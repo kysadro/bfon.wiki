@@ -1,1 +1,1 @@
-E
+[Documentation](https://github.com/kysadro/bfon/wiki/Documentation)
