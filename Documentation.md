@@ -1,6 +1,6 @@
 ```javascript
 /* ----- Part 1: Making the data ----- */
-const bfon = require("./bfon.js").create({
+const bfon = require("bfon").create({
     ignoreWarnings: 0,  // Used in the future to ignore console.logged warnings
     defaultMetas: true  // Default metas are used to specify what the variable is (example: integers, strings, arrays)
 });
