@@ -1,4 +1,4 @@
-`/* ----- Part 1: Making the data ----- */
+```/* ----- Part 1: Making the data ----- */
 const bfon = require("./bfon.js").create({
     ignoreWarnings: 0,  // Used in the future to ignore console.logged warnings
     defaultMetas: true  // Default metas are used to specify what the variable is (example: integers, strings, arrays)
@@ -56,4 +56,4 @@ console.log(element3);
 */
 // (Array values NEED to be put on separate lines and the commas at the end of each value are optional)
 
-// There are also comments and JSON objects (One-line comments work the same way they do in JavaScript)`
+// There are also comments and JSON objects (One-line comments work the same way they do in JavaScript)```
