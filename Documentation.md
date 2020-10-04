@@ -6,22 +6,22 @@ const bfon = require("bfon").create({
 });
 
 // bfon.create.Element(meta, name, value);
-// create.Element makes a new Element and returns the element (It should be stored in an array)
+// create.Element makes a new Element and returns it's info (It should be stored in an array)
 const data = [
     bfon.create.Element("str", "stringExample", "Hello World!"),
     bfon.create.Element("int", "integerExample", 123),
     bfon.create.Element("obj", "objExample", {name: "Jon", age: 70})
 ];
 
-// Now we can store our data in a BFON file!
+// Now we can write our data to a BFON file!
 
-// Note: "ParseData" is used to forge together all the data into a string
+// Note: "ParseData" is used to forge together all our data into a string
 bfon.IO.Write("./example.bfon", bfon.IO.ParseData(data));
 
 
 /* ----- Part 2: Getting the data ----- */
 
-// In order to get the data we can use bfon.IO.Read();
+// In order to read our file we can use bfon.IO.Read();
 const newData = bfon.IO.Read("./example.bfon");
 
 // bfon.get.Element(data, name);
