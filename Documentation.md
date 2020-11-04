@@ -49,9 +49,9 @@ console.log(element3);
 // Arrays act the same way as in other languages but they need to be made around a specific syntax
 /*
     arr myArray = <array>
-        myValue1,
-        myValue2,
-        myValue3,
+        myValue1
+        myValue2
+        myValue3
         [etc..]
     </array>
 */
